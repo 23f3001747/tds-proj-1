@@ -1,0 +1,103 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+.env
+venv/
+ENV/
+env/
+.venv/
+pip-wheel-metadata/
+*.log
+
+# ==========================
+# IDEs / Editors
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# ==========================
+# Build / Distribution
+# ==========================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+*.manifest
+*.spec
+.wheels/
+
+# ==========================
+# Testing / Coverage
+# ==========================
+.coverage
+coverage.xml
+.pytest_cache/
+htmlcov/
+nosetests.xml
+test-results/
+
+# ==========================
+# Notebooks
+# ==========================
+.ipynb_checkpoints
+
+# ==========================
+# Hugging Face / Deployment
+# ==========================
+# Temporary build files created by Spaces
+space.log
+output.log
+/tmp/
+.cache/
+__huggingface__
+*.sqlite3
+
+# ==========================
+# GitHub / Tokens / Secrets
+# ==========================
+# Never commit your secrets!
+.env
+*.key
+*.pem
+token.txt
+
+# ==========================
+# Docker
+# ==========================
+# Docker build artifacts
+*.tar
+*.pid
+*.sock
+*.db
+*.db-journal
+Dockerfile~
+.dockerignore
+
+# ==========================
+# Misc
+# ==========================
+# VSCode / JetBrains backups
+*.code-workspace
+*.iml
